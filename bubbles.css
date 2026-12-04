@@ -1,0 +1,12 @@
+body {
+    background: radial-gradient(#1c1c1c 20%, transparent 21%, transparent 79%, #1c1c1c 80%);
+    background-size: 3em 3em;
+    background-color: #000;
+    height: 160vh;
+}
+
+.bubble {
+    width: 40%;
+    min-width: 300px;
+    padding: 3rem;
+}
